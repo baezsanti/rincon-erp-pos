@@ -1,1 +1,26 @@
+# ========================
+# REGLAS PARA PYTHON (Backend)
+# ========================
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
 .env
+*.sqlite3
+*.db
+
+# ========================
+# REGLAS PARA NODE/REACT (Frontend)
+# ========================
+node_modules/
+dist/
+build/
+.npm
+.eslintcache
+
+# ========================
+# SISTEMA OPERATIVO Y OTROS
+# ========================
+.DS_Store
+Thumbs.db

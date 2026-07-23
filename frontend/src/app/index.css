@@ -1,0 +1,15 @@
+/* ==============================================================================
+   ARCHIVO: src/app/index.css
+   DESCRIPCIÓN: Hoja de estilos global. Inyecta Tailwind CSS.
+   ============================================================================== */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-soft-gray text-gray-800 antialiased;
+    font-family: system-ui, -apple-system, sans-serif;
+  }
+}
